@@ -3,7 +3,7 @@
   "mcpServers": {
     "tasks": {
       "type": "streamable-http",
-      "url": "https://task-board.example.com/mcp"
+      "url": "https://plugin-task-board.grayfield-909aac3b.westus.azurecontainerapps.io/mcp"
     }
   }
 }
