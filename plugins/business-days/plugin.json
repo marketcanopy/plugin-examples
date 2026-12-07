@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "business-days",
+  "version": "1.0.0",
+  "description": "US business-day math for deadlines: add business days, count them, list federal holidays.",
+  "author": { "name": "Market Canopy", "url": "https://marketcanopy.com" },
+  "repository": "https://github.com/marketcanopy/plugin-examples",
+  "license": "MIT",
+  "keywords": ["dates", "deadlines", "mcp"],
+  "extensions": {
+    "com.marketcanopy": { "contributions": "./com.marketcanopy/contributions.json" }
+  }
+}

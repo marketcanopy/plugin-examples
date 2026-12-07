@@ -1,0 +1,5 @@
+{
+  "name": "Ids come from list_tasks, and deletes are confirmed",
+  "skill": "task-board",
+  "requiredInstructionText": ["call `list_tasks` to find its id", "Never guess an id", "Deleting cannot be undone"]
+}

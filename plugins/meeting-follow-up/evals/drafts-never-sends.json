@@ -1,0 +1,6 @@
+{
+  "name": "The recap is drafted, never sent",
+  "skill": "meeting-follow-up",
+  "requiredInstructionText": ["Create the email as a draft", "Never send it yourself"],
+  "forbiddenInstructionText": ["send the email to"]
+}

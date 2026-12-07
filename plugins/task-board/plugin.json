@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "task-board",
+  "version": "1.0.0",
+  "description": "A small task board whose tools read, write and delete, to show how Canopy asks before it changes things.",
+  "author": { "name": "Market Canopy", "url": "https://marketcanopy.com" },
+  "repository": "https://github.com/marketcanopy/plugin-examples",
+  "license": "MIT",
+  "keywords": ["tasks", "mcp", "approvals"],
+  "extensions": {
+    "com.marketcanopy": { "contributions": "./com.marketcanopy/contributions.json" }
+  }
+}
