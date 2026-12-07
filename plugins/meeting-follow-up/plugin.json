@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meeting-follow-up",
+  "version": "1.0.0",
+  "description": "A skill that turns a finished meeting into a recap email draft and follow-up tasks.",
+  "author": { "name": "Market Canopy", "url": "https://marketcanopy.com" },
+  "repository": "https://github.com/marketcanopy/plugin-examples",
+  "license": "MIT",
+  "keywords": ["meetings", "skills"],
+  "extensions": {
+    "com.marketcanopy": { "contributions": "./com.marketcanopy/contributions.json" }
+  }
+}

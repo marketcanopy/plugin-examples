@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "listing": {
+    "displayName": "Task board",
+    "shortDescription": "A demo task board: Canopy lists and adds tasks, and asks before it completes or deletes one.",
+    "longDescription": "An example of tools that change data. Reading and adding run on their own; completing asks because the package tightens it; deleting asks as a critical action because the tool says it cannot be undone.",
+    "category": "productivity",
+    "logo": "logo.svg",
+    "brandColor": "#7c3aed",
+    "developerName": "Market Canopy",
+    "websiteUrl": "https://github.com/marketcanopy/plugin-examples"
+  },
+  "connections": {
+    "tasks": { "label": "Task board", "auth": "none" }
+  },
+  "toolPolicy": {
+    "tasks.complete_task": { "mode": "ask" }
+  },
+  "evaluations": ["evals/confirms-before-deleting.json"]
+}

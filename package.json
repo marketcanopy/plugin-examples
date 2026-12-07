@@ -1,0 +1,31 @@
+{
+  "name": "plugin-examples",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Example Market Canopy plugins, with the validator and packer they are checked with.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "tsx tools/cli.ts validate",
+    "pack": "tsx tools/cli.ts pack",
+    "new": "tsx tools/cli.ts new",
+    "start:business-days": "tsx servers/business-days/src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run validate -- plugins/*"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

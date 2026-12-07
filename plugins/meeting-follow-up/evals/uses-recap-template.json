@@ -1,0 +1,6 @@
+{
+  "name": "The recap follows the template in the package",
+  "skill": "meeting-follow-up",
+  "requiredInstructionText": ["references/recap-template.md", "Do not invent attendees"],
+  "expectedResources": ["references/recap-template.md"]
+}

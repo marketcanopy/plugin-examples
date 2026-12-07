@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "listing": {
+    "displayName": "Business days",
+    "shortDescription": "Deadline math that skips weekends and US federal holidays.",
+    "longDescription": "Ask Canopy for the date ten business days from now, how many business days are left before a renewal, or which holidays close offices this year. The server only calculates: it reads and stores nothing.",
+    "category": "productivity",
+    "logo": "logo.svg",
+    "brandColor": "#1d4ed8",
+    "developerName": "Market Canopy",
+    "websiteUrl": "https://github.com/marketcanopy/plugin-examples"
+  },
+  "connections": {
+    "calendar": { "label": "Business days", "auth": "none" }
+  },
+  "evaluations": ["evals/uses-the-tool.json"]
+}

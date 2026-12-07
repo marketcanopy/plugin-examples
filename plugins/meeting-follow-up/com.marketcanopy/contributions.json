@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "listing": {
+    "displayName": "Meeting follow-up",
+    "shortDescription": "Turns a finished meeting into a recap email draft and follow-up tasks.",
+    "longDescription": "A skills-only plugin: no server to host. Canopy follows the procedure with the tools you already have, drafts the recap for you to send, and creates a task for each action item.",
+    "category": "productivity",
+    "logo": "logo.svg",
+    "brandColor": "#0f766e",
+    "developerName": "Market Canopy",
+    "websiteUrl": "https://github.com/marketcanopy/plugin-examples"
+  },
+  "evaluations": ["evals/drafts-never-sends.json", "evals/uses-recap-template.json"]
+}

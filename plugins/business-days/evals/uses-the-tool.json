@@ -1,0 +1,5 @@
+{
+  "name": "Business days are calculated with the tool",
+  "skill": "business-day-deadlines",
+  "requiredInstructionText": ["add_business_days", "count_business_days", "Do not count them in your head"]
+}
