@@ -3,7 +3,7 @@
   "mcpServers": {
     "calendar": {
       "type": "streamable-http",
-      "url": "https://business-days.example.com/mcp"
+      "url": "https://plugin-business-days.grayfield-909aac3b.westus.azurecontainerapps.io/mcp"
     }
   }
 }

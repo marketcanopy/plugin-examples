@@ -67,7 +67,14 @@ docker build --build-arg SERVER=business-days -t business-days .
 docker run -p 3000:3000 business-days
 ```
 
-Host it on any HTTPS address, then put that address in the plugin's `mcp.json` in place of the `example.com` one. Market Canopy only connects to `https` servers on public addresses.
+Host it on any HTTPS address, then put that address in the plugin's `mcp.json`. Market Canopy only connects to `https` servers on public addresses.
+
+Both example servers are running, so the plugins here work as they are:
+
+- `https://plugin-business-days.grayfield-909aac3b.westus.azurecontainerapps.io/mcp`
+- `https://plugin-task-board.grayfield-909aac3b.westus.azurecontainerapps.io/mcp`
+
+When you copy one of them, point its `mcp.json` at your own server. They scale to zero when idle, so the first call after a quiet spell takes a few seconds.
 
 The task board keeps its tasks in memory and has no sign-in, so everyone who reaches it shares one board. It is there to show tool annotations; a real server keeps data in a database and signs people in with OAuth 2.1, so each person sees only their own.
 
